@@ -1,0 +1,1 @@
+Welcome to the documentation. If you're here, you're probably in maintenance and something probably broke very very bad. I'm going to do the best I can to explain how things work, so good luck.
