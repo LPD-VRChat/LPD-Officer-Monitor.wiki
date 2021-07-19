@@ -2,6 +2,8 @@ Welcome to the documentation. If you're here, you're probably in maintenance and
 
 The root folder contains several subdirectories which house the different portions of the bot.
 
+***
+
 # Configuration
 ## Settings
 This subdirectory holds the various settings files for things like Role and Channel IDs.
@@ -34,6 +36,8 @@ This subdirectory holds things such as API Keys and Client secrets.
 * `dev.py` is not monitored by GitHub, contains the keys for the Development server. This file is imported only if the `LPD_OFFICER_MONITOR_ENVIRONMENT` environmental variable is set to `dev`, and overwrites the values in `base.py`.
 * `production.py` is not monitored by GitHub, contains the settings for the Production server. This file is imported only if the `LPD_OFFICER_MONITOR_ENVIRONMENT` environmental variable is **NOT** set to `dev`, and overwrites the values in `base.py`.
 * `local.py` is not monitored by GitHub, and should contain any local overwrites you need for your personal environment. This file is always imported last, and will overwrite the values in `base.py`, `dev.py`, and `production.py`.
+
+***
 
 # Main Logic
 ## `main.py`
@@ -131,4 +135,21 @@ def setup(bot):
 This section is responsible for starting the bot and handling KeyboardInterrupt
 * This section should not be edited. If for some reason it breaks, check `Keys.DISCORD_TOKEN` first.
 
+***
+
+# BusinessLayer
+This section will contain all the primary logic for the bot
+
+***
+
+# StorageLayer
+This section will handle database operations and object models
+
+***
+
+# UILayer
+## DiscordCommands
+This section will be responsible for producing finished results for Discord.
+## WebManager
+The webserver is a single-file class that pulls data from the rest of the code body.
 
